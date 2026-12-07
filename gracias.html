@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Elige fecha y hora · Asesoría con Carlos Montemayor</title>
+  <meta name="robots" content="noindex">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Montserrat:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header class="cabecera">
+    <div class="contenedor">
+      <a class="marca" href="index.html" style="color:inherit;text-decoration:none">CARLOS MONTEMAYOR</a>
+      <span class="etiqueta">Ahorro e inversión educativa</span>
+    </div>
+  </header>
+
+  <main>
+    <!-- ESTADO 1: SOLICITUD RECIBIDA, CITA PENDIENTE -->
+    <section id="estadoPendiente" class="estado activo" style="padding:64px 24px 104px">
+      <div class="contenedor fila" style="align-items:flex-start;gap:56px 72px">
+        <div class="pila" style="flex:1 1 420px;min-width:0;gap:22px">
+          <span class="etiqueta">Solicitud recibida</span>
+          <h1 class="titulo-xl" style="font-size:clamp(32px,4.4vw,54px)">¡Excelente<span data-nombre-coma></span>! Estás un paso más cerca de preparar el futuro educativo de tus hijos.</h1>
+          <p class="texto-2" style="max-width:52ch">Recibimos tu información. Ahora selecciona el día y horario que mejor te funcione para tener una asesoría personalizada con Carlos Montemayor.</p>
+          <ol class="pasos" style="margin-top:8px">
+            <li><span class="n" style="color:var(--dorado)">1</span><span class="txt"><b>Elige fecha y hora.</b><br><span style="color:var(--gris);font-size:16px">Consulta la disponibilidad real del calendario.</span></span></li>
+            <li><span class="n" style="color:var(--dorado)">2</span><span class="txt"><b>Confirma tu reunión.</b><br><span style="color:var(--gris);font-size:16px">Recibirás los detalles de tu cita por los medios autorizados.</span></span></li>
+            <li><span class="n" style="color:var(--dorado)">3</span><span class="txt"><b>Prepara tus preguntas.</b><br><span style="color:var(--gris);font-size:16px">Ten presente la edad de tus hijos, las universidades que te interesan y el presupuesto que podrías destinar.</span></span></li>
+          </ol>
+        </div>
+        <div class="calendly-caja" style="flex:1.3 1 520px;min-width:0">
+          <div style="display:flex;align-items:center;gap:14px;margin-bottom:18px">
+            <img src="img/carlos.jpg" alt="Carlos Montemayor" style="width:56px;height:56px;border-radius:50%;object-fit:cover;object-position:50% 18%">
+            <div style="line-height:1.35">
+              <span style="display:block;font-size:17px;font-weight:700">Asesoría personalizada</span>
+              <span style="display:block;font-size:14px;color:var(--gris)">con Carlos Montemayor</span>
+            </div>
+          </div>
+          <!-- Calendario de Calendly: main.js le pone la URL con nombre, correo y UTM -->
+          <div id="calendly" class="calendly-inline-widget" data-url="https://calendly.com/cmontemayor261229/30min"></div>
+          <p style="margin-top:16px;text-align:center;font-size:14px;color:var(--gris)">¿No ves el calendario? <a data-link="calendly" href="https://calendly.com/cmontemayor261229/30min" target="_blank" rel="noopener">Ábrelo aquí</a>.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ESTADO 2: CITA CONFIRMADA (se muestra cuando Calendly confirma) -->
+    <section id="estadoConfirmada" class="estado" style="padding:64px 24px 104px">
+      <div class="contenedor fila" style="align-items:flex-start;gap:56px 72px">
+        <div class="pila" style="flex:1 1 520px;min-width:0;gap:22px">
+          <span class="etiqueta">Cita confirmada</span>
+          <h1 class="titulo-xl" style="font-size:clamp(32px,4.4vw,54px)">¡Tu asesoría con Carlos Montemayor está agendada!</h1>
+          <p class="texto-2" style="max-width:54ch">En esta reunión podrás conocer alternativas de ahorro e inversión educativa según la edad de tus hijos, tus objetivos y tus posibilidades.</p>
+          <p class="texto-2" style="max-width:54ch">Te enviamos por correo la fecha, la hora y el enlace de la reunión, con la opción de agregarla a tu calendario.</p>
+          <a class="btn btn--dorado" href="index.html" style="align-self:flex-start">VOLVER AL INICIO</a>
+        </div>
+        <figure style="flex:0 1 380px;min-width:0;margin:0" class="pila">
+          <img src="img/carlos.jpg" alt="Carlos Montemayor" style="width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 18%;border-radius:20px">
+          <figcaption style="font-size:15px;color:var(--gris)">Ten a la mano la edad de tus hijos, las universidades que te interesan y el presupuesto que podrías destinar.</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie" style="padding:32px 24px 56px;border-top:1px solid var(--linea)">
+    <div class="contenedor fila" style="justify-content:space-between;gap:16px;font-size:14px;color:var(--gris-2)">
+      <span>Carlos Montemayor · Planeación patrimonial y educativa</span>
+      <a href="#">Aviso de privacidad</a>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

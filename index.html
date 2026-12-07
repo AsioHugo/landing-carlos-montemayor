@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ahorro e inversión para la universidad de tus hijos · Carlos Montemayor</title>
+  <meta name="description" content="Conoce alternativas de ahorro e inversión para la universidad de tus hijos desde $3,000 al mes. Agenda una asesoría personalizada con Carlos Montemayor.">
+  <meta property="og:title" content="La universidad de tus hijos puede costar millones. ¿Ya comenzaste a ahorrar?">
+  <meta property="og:description" content="Calcula cuánto podría costar su universidad y agenda una asesoría con Carlos Montemayor.">
+  <meta property="og:image" content="img/graduacion.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;0,900;1,600;1,700&family=Montserrat:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header class="cabecera">
+    <div class="contenedor">
+      <span class="marca">CARLOS MONTEMAYOR</span>
+      <span class="etiqueta">Ahorro e inversión educativa</span>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="contenedor fila">
+        <div class="hero__texto">
+          <h1 class="titulo-xl">La universidad de tus hijos puede costar millones. ¿Ya comenzaste a <span class="acento">ahorrar e invertir</span> para ella?</h1>
+          <div class="hero__parrafos">
+            <p>La educación de tus hijos es una de las decisiones más importantes de tu vida.</p>
+            <p>Conoce alternativas de ahorro e inversión para preparar su futuro universitario, con opciones desde <strong>$3,000 MXN mensuales</strong>, dependiendo de su edad, el tiempo disponible y tus objetivos.</p>
+            <p>Descubre cómo comenzar a construir un fondo educativo sin esperar a que llegue la primera colegiatura.</p>
+          </div>
+          <ul class="palomitas">
+            <li><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C9A96E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5l5 5L19.5 7"/></svg>Planeación para preparatoria y universidad.</li>
+            <li><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C9A96E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5l5 5L19.5 7"/></svg>Aportaciones según la edad de tus hijos.</li>
+            <li><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C9A96E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5l5 5L19.5 7"/></svg>Alternativas personalizadas de ahorro e inversión educativa.</li>
+          </ul>
+          <div class="pila" style="gap:12px">
+            <a class="btn btn--dorado" href="#registro" style="align-self:flex-start">AGENDA TU ASESORÍA PERSONALIZADA</a>
+            <span style="font-size:15px;color:var(--gris)">Con Carlos Montemayor · Conoce tus opciones antes de tomar una decisión.</span>
+            <div class="hero__enlaces">
+              <a href="#webinar">Prefiero ver primero el webinar gratuito</a>
+              <a href="#guia">Ver la guía de universidades</a>
+            </div>
+          </div>
+        </div>
+        <figure class="hero__foto">
+          <img src="img/carlos.jpg" alt="Carlos Montemayor, coach en estrategias de inversión y planeación patrimonial" width="400" height="500">
+        </figure>
+      </div>
+    </section>
+
+    <!-- CALCULADORA -->
+    <section class="seccion seccion--oscura">
+      <div class="contenedor pila" style="gap:48px">
+        <div class="fila" style="align-items:flex-end;gap:24px 72px">
+          <h2 class="titulo-l col" style="flex-basis:520px">¿Cuánto podría costar la universidad de tus hijos cuando llegue el momento?</h2>
+          <div class="col pila texto-2" style="flex-basis:380px;gap:10px;font-size:17px">
+            <p>Hoy, una carrera en determinadas universidades privadas de prestigio en México puede representar una inversión de más de un millón de pesos.</p>
+            <p>Si tus hijos todavía son pequeños, vale la pena considerar cómo podrían cambiar los costos educativos con el paso del tiempo.</p>
+          </div>
+        </div>
+        <div class="calc">
+          <div class="calc__control">
+            <span style="font-size:15px;color:var(--gris)">Costo actual de referencia: <strong style="color:var(--blanco)">$1,500,000 MXN</strong></span>
+            <label class="calc__label" for="edadHijo"><span>Edad de tu hijo</span><span class="calc__edad" id="calcEdad">5 años</span></label>
+            <input id="edadHijo" type="range" min="0" max="17" step="1" value="5">
+            <div class="calc__extremos"><span>0 años</span><span>17 años</span></div>
+          </div>
+          <div class="calc__resultado">
+            <span style="font-size:16px;color:var(--gris)">Costo futuro ilustrativo a los 18 años</span>
+            <output class="calc__cifra" id="calcCosto" for="edadHijo" aria-live="polite">$3,199,000</output>
+            <div class="calc__datos">
+              <div><span class="k">Años que faltan</span><span class="v" id="calcFaltan">13 años</span></div>
+              <div><span class="k">Diferencia contra hoy</span><span class="v" id="calcDif">+$1,699,000</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="fila" style="align-items:center;gap:20px 40px">
+          <p class="frase col" style="flex-basis:520px">El mejor momento para conocer cuánto necesitas preparar no es cuando llegue la colegiatura. <span style="color:var(--dorado)">Es antes.</span></p>
+          <a class="btn btn--dorado" href="#registro">QUIERO CONOCER MI PLAN EDUCATIVO</a>
+        </div>
+        <p class="nota">Proyección matemática ilustrativa con un aumento hipotético del 6% anual. No representa una predicción de colegiaturas, un rendimiento de inversión ni una garantía de costos futuros. Los precios reales dependen de cada universidad, carrera, campus y periodo.</p>
+      </div>
+    </section>
+
+    <!-- QUÉ DESCUBRIRÁS -->
+    <section class="seccion">
+      <div class="contenedor fila" style="gap:48px 80px">
+        <div class="pila" style="flex:1 1 320px;min-width:0;gap:18px">
+          <h2 class="titulo-l">Una conversación hoy puede ayudarte a preparar años de educación.</h2>
+          <p class="texto-2" style="max-width:34ch">En tu asesoría personalizada con Carlos Montemayor podrás conocer:</p>
+          <a class="btn btn--borde" href="#registro" style="align-self:flex-start;margin-top:10px;min-height:54px;font-size:15px">AGENDA UNA ASESORÍA CON CARLOS</a>
+          <img class="foto-redonda" src="img/titulo.jpg" alt="Un joven recibe su título universitario en la ceremonia de graduación" loading="lazy">
+        </div>
+        <ol class="lista-lineas" style="flex:2 1 560px;min-width:0">
+          <li><span class="num">01</span><div><span class="t">Cuánto podría costar la educación de tus hijos</span><span class="d">Analizaremos los años que faltan para preparatoria y universidad y las instituciones educativas que tienes en mente.</span></div></li>
+          <li><span class="num">02</span><div><span class="t">Cuánto podrías necesitar aportar mensualmente</span><span class="d">Revisaremos cómo influye la edad de tus hijos y qué metas podrían ser viables de acuerdo con tu presupuesto.</span></div></li>
+          <li><span class="num">03</span><div><span class="t">Qué alternativas de ahorro e inversión educativa existen</span><span class="d">Conocerás opciones de planeación a largo plazo y las características, costos, condiciones y riesgos de las alternativas disponibles.</span></div></li>
+          <li><span class="num">04</span><div><span class="t">Cómo considerar la protección de tu familia</span><span class="d">Exploraremos los mecanismos de protección familiar que puedan estar incluidos en determinadas soluciones educativas.</span></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- PARA TI SI -->
+    <section class="seccion seccion--marfil">
+      <div class="contenedor pila" style="gap:44px">
+        <div class="fila" style="align-items:flex-end;justify-content:space-between;gap:28px 48px">
+          <h2 class="titulo-l" style="flex:1 1 420px">Esta asesoría es para ti si…</h2>
+          <img src="img/examen.jpg" alt="Estudiante universitaria concentrada durante un examen" loading="lazy" style="flex:0 1 420px;width:420px;max-width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:18px">
+        </div>
+        <ul class="rejilla-4">
+          <li><span class="t">Tienes hijos y piensas en su futuro.</span><span class="d">Quieres prepararte para sus gastos de preparatoria y universidad.</span></li>
+          <li><span class="t">Sueñas con brindarles grandes oportunidades.</span><span class="d">Te gustaría que puedan considerar instituciones como el Tec de Monterrey, Ibero, ITAM, Universidad Panamericana u otras universidades.</span></li>
+          <li><span class="t">Puedes considerar un ahorro mensual desde $3,000.</span><span class="d">Deseas evaluar si una aportación periódica se ajusta a tus posibilidades.</span></li>
+          <li><span class="t">Prefieres planear antes que improvisar.</span><span class="d">Quieres conocer alternativas para construir un fondo educativo a largo plazo.</span></li>
+        </ul>
+        <p class="nota">Las universidades mencionadas son ejemplos de posibles metas educativas. No se afirma ninguna afiliación o convenio con ellas.</p>
+      </div>
+    </section>
+
+    <!-- COSTO DE ESPERAR -->
+    <section class="seccion">
+      <div class="contenedor pila" style="gap:44px">
+        <div class="fila" style="align-items:flex-end;justify-content:space-between;gap:20px 48px">
+          <h2 class="titulo-l" style="flex:1 1 560px">No es solamente cuánto ahorras. También importa cuándo empiezas.</h2>
+          <p class="texto-2" style="flex:0 1 380px">Dos familias desean reunir la misma cantidad para la universidad de sus hijos. <strong style="color:var(--blanco)">Meta ilustrativa: $900,000 MXN a los 18 años.</strong></p>
+        </div>
+        <div class="pila" style="gap:32px">
+          <div class="barra-fila">
+            <div class="barra-meta"><b>FAMILIA A · comienza cuando su hijo tiene 3 años</b><span style="color:var(--gris)">15 años disponibles</span></div>
+            <div class="barra barra--a">$5,000 al mes</div>
+          </div>
+          <div class="barra-fila">
+            <div class="barra-meta"><b>FAMILIA B · comienza cuando su hijo tiene 10 años</b><span style="color:var(--gris)">8 años disponibles</span></div>
+            <div class="barra barra--b">$9,375 al mes</div>
+          </div>
+        </div>
+        <div class="fila" style="align-items:center;gap:32px 64px;padding-top:12px;border-top:1px solid var(--linea)">
+          <p class="cifra-dorada" style="flex:1 1 420px">$4,375 más cada mes por comenzar después.</p>
+          <div class="pila texto-2" style="flex:1 1 380px;gap:10px;font-size:17px">
+            <p>La edad de tus hijos puede cambiar considerablemente la aportación mensual necesaria para alcanzar una meta educativa.</p>
+            <p style="color:var(--blanco);font-weight:600">No necesitas adivinar cuánto ahorrar. Necesitas conocer tu plazo, tu objetivo y las alternativas disponibles.</p>
+          </div>
+        </div>
+        <a class="btn btn--dorado" href="#registro" style="align-self:flex-start">DESCUBRE CUÁNTO PODRÍAS NECESITAR AHORRAR</a>
+        <p class="nota">Ejemplo matemático de aportaciones constantes, sin rendimientos, inflación ni costos. No representa una cotización de un producto financiero.</p>
+      </div>
+    </section>
+
+    <!-- GUÍA -->
+    <section id="guia" class="seccion seccion--oscura">
+      <div class="contenedor pila" style="gap:56px">
+        <div class="fila" style="align-items:flex-end;justify-content:space-between;gap:20px 56px">
+          <div class="pila" style="flex:1 1 600px;gap:14px">
+            <span class="etiqueta">Guía digital</span>
+            <h2 class="titulo-l">¿Qué escuela es la mejor para tus hijos y cuánto cuesta realmente?</h2>
+          </div>
+          <p class="texto-2" style="flex:0 1 420px">La Guía de Planeación Educativa reúne el comparativo de escuelas y universidades de México por nivel educativo, para que definas su meta con datos y no con suposiciones.</p>
+        </div>
+        <div class="fila" style="align-items:flex-start;gap:48px 64px">
+          <div class="mosaico" style="flex:1 1 380px;min-width:0;max-width:460px">
+            <div class="portada">
+              <span class="etiqueta">Carlos Montemayor</span>
+              <div class="pila" style="gap:14px">
+                <span class="portada__titulo">Guía de planeación educativa</span>
+                <span class="portada__linea"></span>
+                <span class="texto-2" style="font-size:17px;line-height:1.45">Comparativo de escuelas y universidades en México, por nivel educativo</span>
+              </div>
+              <span style="font-size:14px;color:var(--gris)">Edición 2027</span>
+            </div>
+            <img src="img/universidades-fila1.jpg" alt="Campus de universidades de México" loading="lazy" style="aspect-ratio:608/143">
+            <img src="img/universidades-fila2.jpg" alt="Edificios de universidades de México" loading="lazy" style="aspect-ratio:608/145">
+          </div>
+          <div class="pila" style="flex:1.2 1 480px;min-width:0;gap:32px">
+            <ul class="lista-check">
+              <li><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C9A96E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;margin-top:4px"><path d="M4.5 12.5l5 5L19.5 7"/></svg><div><span class="t">Comparativo de escuelas por nivel educativo</span><span class="d">Preparatorias y universidades públicas y privadas de las principales ciudades de México, lado a lado.</span></div></li>
+              <li><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C9A96E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;margin-top:4px"><path d="M4.5 12.5l5 5L19.5 7"/></svg><div><span class="t">Costos de referencia y duración</span><span class="d">Colegiaturas publicadas por cada institución, años de estudio y costo total estimado de la carrera.</span></div></li>
+              <li><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C9A96E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;margin-top:4px"><path d="M4.5 12.5l5 5L19.5 7"/></svg><div><span class="t">Plantilla para calcular tu meta</span><span class="d">Define la escuela objetivo, los años que faltan y cuánto apartar al mes.</span></div></li>
+              <li><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C9A96E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;margin-top:4px"><path d="M4.5 12.5l5 5L19.5 7"/></svg><div><span class="t">Checklist antes de elegir un plan de ahorro</span><span class="d">Las preguntas que conviene hacer sobre costos, plazos, protección y condiciones.</span></div></li>
+            </ul>
+            <div class="precio">
+              <div>
+                <span style="display:block;font-size:14px;color:var(--gris)">Guía digital en PDF</span>
+                <span class="precio__monto">$100 MXN</span>
+              </div>
+              <a class="btn btn--dorado" data-link="guia" href="#">QUIERO LA GUÍA</a>
+            </div>
+          </div>
+        </div>
+        <div class="pila" style="gap:16px">
+          <h3 style="font-size:20px">Una muestra del comparativo</h3>
+          <div class="tabla-envoltura">
+            <table class="tabla">
+              <thead><tr><th>Institución</th><th>Tipo</th><th>Sede</th><th>Colegiatura de referencia</th></tr></thead>
+              <tbody>
+                <tr><td>UNAM</td><td>Pública</td><td>Ciudad de México</td><td><span class="candado"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#C9A96E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>En la guía</span></td></tr>
+                <tr><td>IPN</td><td>Pública</td><td>Ciudad de México</td><td><span class="candado"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#C9A96E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>En la guía</span></td></tr>
+                <tr><td>UANL</td><td>Pública</td><td>Nuevo León</td><td><span class="candado"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#C9A96E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>En la guía</span></td></tr>
+                <tr><td>Tec de Monterrey</td><td>Privada</td><td>Varias sedes</td><td><span class="candado"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#C9A96E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>En la guía</span></td></tr>
+                <tr><td>ITAM</td><td>Privada</td><td>Ciudad de México</td><td><span class="candado"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#C9A96E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>En la guía</span></td></tr>
+                <tr><td>Universidad Iberoamericana</td><td>Privada</td><td>Ciudad de México y otras sedes</td><td><span class="candado"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#C9A96E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>En la guía</span></td></tr>
+                <tr><td>Universidad Panamericana</td><td>Privada</td><td>CDMX, Guadalajara y Aguascalientes</td><td><span class="candado"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#C9A96E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>En la guía</span></td></tr>
+                <tr><td>UDLAP</td><td>Privada</td><td>Puebla</td><td><span class="candado"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#C9A96E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>En la guía</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="nota">Muestra del contenido. Las instituciones se mencionan solo como referencia; no existe afiliación ni convenio con ellas.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CARLOS -->
+    <section class="seccion seccion--oscura" style="border-top:1px solid var(--linea)">
+      <div class="contenedor fila" style="align-items:center;gap:48px 80px">
+        <img class="carlos-foto" src="img/carlos.jpg" alt="Carlos Montemayor" loading="lazy">
+        <div class="pila col" style="flex-basis:480px;gap:20px">
+          <h2 class="titulo-l" style="font-size:clamp(28px,3.4vw,42px)">El futuro educativo de tus hijos merece una planeación personalizada.</h2>
+          <div>
+            <span style="display:block;font-size:16px;font-weight:700;letter-spacing:2px">CARLOS MONTEMAYOR</span>
+            <span style="display:block;font-size:15px;color:var(--dorado)">Coach en estrategias de inversión y planeación patrimonial</span>
+          </div>
+          <div class="pila texto-2" style="gap:12px;max-width:62ch;font-size:17px">
+            <p>Carlos Montemayor acompaña a las familias a explorar alternativas de planeación patrimonial y educativa.</p>
+            <p>Su enfoque consiste en conocer tus objetivos, el tiempo disponible y tus posibilidades económicas para ayudarte a evaluar opciones de ahorro e inversión orientadas al futuro educativo de tus hijos.</p>
+            <p>Durante la asesoría podrás resolver tus dudas y conocer las características de las alternativas disponibles antes de tomar una decisión.</p>
+          </div>
+          <p class="cita">“El problema casi nunca es el dinero. Es el tiempo.”</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- WEBINAR -->
+    <section id="webinar" class="seccion">
+      <div class="contenedor fila" style="align-items:center;gap:48px 72px">
+        <div class="pila col" style="flex-basis:520px;gap:22px">
+          <span class="etiqueta">Webinar gratuito</span>
+          <h2 class="titulo-l">Únete a nuestro webinar gratuito</h2>
+          <p class="texto-2" style="max-width:52ch">Te explicamos paso a paso cómo funciona este programa de ahorro educativo para la universidad de tus hijos, antes de que tomes cualquier decisión.</p>
+          <div style="align-self:flex-start;display:inline-flex;align-items:center;gap:12px;padding:12px 18px;background:var(--negro-2);border-radius:12px">
+            <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C9A96E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
+            <span style="font-size:16px;font-weight:600">En línea</span>
+          </div>
+          <ul class="palomitas">
+            <li><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C9A96E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5l5 5L19.5 7"/></svg>Cuánto podría costar la universidad de tus hijos según su edad</li>
+            <li><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C9A96E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5l5 5L19.5 7"/></svg>Cómo funciona el seguro de ahorro educativo: aportaciones, crecimiento y protección</li>
+            <li><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C9A96E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5l5 5L19.5 7"/></svg>Qué preguntar antes de elegir un plan para tus hijos</li>
+            <li><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C9A96E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5l5 5L19.5 7"/></svg>Preguntas y respuestas con Carlos</li>
+          </ul>
+          <img src="img/estudiante.jpg" alt="Estudiante sonriente con su mochila en el campus" loading="lazy" style="width:100%;max-width:560px;aspect-ratio:16/9;object-fit:cover;object-position:20% 40%;border-radius:18px">
+        </div>
+        <form id="formWebinar" class="form-claro col" style="flex-basis:420px" novalidate>
+          <h3 class="titulo-l" style="font-size:30px">Regístrate gratis aquí</h3>
+          <div class="campo">
+            <label for="wNombre">Nombre</label>
+            <input class="input" id="wNombre" name="wNombre" type="text" autocomplete="name" placeholder="Tu nombre">
+            <span class="error">Escribe tu nombre.</span>
+          </div>
+          <div class="campo">
+            <label for="wWhatsapp">WhatsApp</label>
+            <div class="telefono"><span>+52</span><input id="wWhatsapp" name="wWhatsapp" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="10 dígitos"></div>
+            <span class="error">Escribe un número de 10 dígitos.</span>
+          </div>
+          <div class="campo">
+            <label for="wCorreo">Correo electrónico</label>
+            <input class="input" id="wCorreo" name="wCorreo" type="email" autocomplete="email" placeholder="tu@correo.com">
+            <span class="error">Revisa el formato del correo.</span>
+          </div>
+          <div class="consentimiento-wrap">
+            <div class="consentimiento">
+              <input id="wAcepto" name="wAcepto" type="checkbox">
+              <label for="wAcepto" style="font-weight:400;color:#4a4640">Acepto recibir el acceso y los recordatorios del webinar por WhatsApp y correo, conforme al <a href="#" style="color:var(--bronce)">aviso de privacidad</a>.</label>
+            </div>
+            <span class="error">Necesitamos tu autorización para enviarte el acceso.</span>
+          </div>
+          <button class="btn btn--negro btn--ancho" type="submit">REGÍSTRATE GRATIS</button>
+          <p class="aviso-envio" role="alert"></p>
+          <p style="text-align:center;font-size:14px;color:#6b655c">Te enviamos el link de acceso por WhatsApp y correo.</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- AGENDA / FORMULARIO DE CALIFICACIÓN -->
+    <section id="registro" class="seccion seccion--marfil">
+      <div class="contenedor fila" style="align-items:flex-start;gap:48px 72px">
+        <div class="pila" style="flex:1 1 360px;min-width:0;gap:22px">
+          <span class="etiqueta">Agenda tu reunión con Carlos</span>
+          <h2 class="titulo-l" style="font-size:clamp(32px,4vw,50px)">Comienza hoy a preparar su futuro universitario.</h2>
+          <p style="max-width:40ch">Completa este breve formulario para conocer tus objetivos y ayudarte a agendar una asesoría personalizada con Carlos Montemayor.</p>
+          <p style="max-width:40ch;font-size:16px;color:#4a4640">Durante la reunión podrás conocer alternativas de ahorro e inversión educativa desde $3,000 mensuales, sujetas a la edad de tus hijos, tu meta y las condiciones del plan.</p>
+          <ol class="pasos">
+            <li><span class="n n--lleno">1</span><span class="txt">Responde este breve formulario.</span></li>
+            <li><span class="n">2</span><span class="txt">Elige el día y la hora de tu reunión en el calendario de Carlos.</span></li>
+          </ol>
+          <div style="display:flex;align-items:center;gap:14px;padding-top:8px">
+            <img src="img/carlos.jpg" alt="" loading="lazy" style="width:56px;height:56px;border-radius:50%;object-fit:cover;object-position:50% 18%">
+            <span style="font-size:15px;color:#4a4640">Solo verás los horarios disponibles y tu cita se confirma en el momento.</span>
+          </div>
+        </div>
+
+        <form id="formAsesoria" class="form-oscuro" style="flex:1 1 500px;min-width:0" novalidate>
+          <div class="campo">
+            <label for="nombre">Nombre completo</label>
+            <input class="input" id="nombre" name="nombre" type="text" autocomplete="name" placeholder="Escribe tu nombre completo">
+            <span class="error">Escribe tu nombre completo.</span>
+          </div>
+          <div class="dos-col">
+            <div class="campo">
+              <label for="whatsapp">Número de WhatsApp</label>
+              <div class="telefono"><span>+52</span><input id="whatsapp" name="whatsapp" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="10 dígitos"></div>
+              <span class="error">Escribe un número de 10 dígitos.</span>
+            </div>
+            <div class="campo">
+              <label for="correo">Correo electrónico</label>
+              <input class="input" id="correo" name="correo" type="email" autocomplete="email" placeholder="tu@correo.com">
+              <span class="error">Revisa el formato del correo.</span>
+            </div>
+          </div>
+
+          <fieldset class="grupo" data-grupo="edad">
+            <legend>¿Qué edad tiene tu hijo menor?</legend>
+            <div class="chips">
+              <label class="chip"><input type="radio" name="edad" value="0 a 4 años"><span>0 a 4 años</span></label>
+              <label class="chip"><input type="radio" name="edad" value="5 a 9 años"><span>5 a 9 años</span></label>
+              <label class="chip"><input type="radio" name="edad" value="10 a 14 años"><span>10 a 14 años</span></label>
+              <label class="chip"><input type="radio" name="edad" value="15 a 18 años"><span>15 a 18 años</span></label>
+              <label class="chip"><input type="radio" name="edad" value="Más de 18 años"><span>Más de 18 años</span></label>
+            </div>
+            <span class="error">Elige una opción.</span>
+          </fieldset>
+
+          <fieldset class="grupo" data-grupo="meta">
+            <legend>¿Qué deseas planear para tus hijos?</legend>
+            <div class="chips">
+              <label class="chip"><input type="radio" name="meta" value="Preparatoria y universidad"><span>Preparatoria y universidad</span></label>
+              <label class="chip"><input type="radio" name="meta" value="Universidad"><span>Universidad</span></label>
+              <label class="chip"><input type="radio" name="meta" value="Preparatoria"><span>Preparatoria</span></label>
+              <label class="chip"><input type="radio" name="meta" value="Quiero conocer las alternativas"><span>Quiero conocer las alternativas</span></label>
+            </div>
+            <span class="error">Elige una opción.</span>
+          </fieldset>
+
+          <fieldset class="grupo" data-grupo="aportacion">
+            <legend>¿Cuánto podrías destinar mensualmente a su ahorro e inversión educativa?</legend>
+            <div class="chips">
+              <label class="chip"><input type="radio" name="aportacion" value="Menos de $3,000 MXN"><span>Menos de $3,000 MXN</span></label>
+              <label class="chip"><input type="radio" name="aportacion" value="$3,000 a $4,999 MXN"><span>$3,000 a $4,999 MXN</span></label>
+              <label class="chip"><input type="radio" name="aportacion" value="$5,000 a $7,999 MXN"><span>$5,000 a $7,999 MXN</span></label>
+              <label class="chip"><input type="radio" name="aportacion" value="$8,000 a $14,999 MXN"><span>$8,000 a $14,999 MXN</span></label>
+              <label class="chip"><input type="radio" name="aportacion" value="$15,000 MXN o más"><span>$15,000 MXN o más</span></label>
+            </div>
+            <span class="error">Elige una opción.</span>
+          </fieldset>
+
+          <fieldset class="grupo" data-grupo="cuando">
+            <legend>¿Cuándo te gustaría comenzar?</legend>
+            <div class="chips">
+              <label class="chip"><input type="radio" name="cuando" value="Lo antes posible"><span>Lo antes posible</span></label>
+              <label class="chip"><input type="radio" name="cuando" value="Durante los próximos 30 días"><span>Durante los próximos 30 días</span></label>
+              <label class="chip"><input type="radio" name="cuando" value="En los próximos tres meses"><span>En los próximos tres meses</span></label>
+              <label class="chip"><input type="radio" name="cuando" value="Por ahora solo quiero información"><span>Por ahora solo quiero información</span></label>
+            </div>
+            <span class="error">Elige una opción.</span>
+          </fieldset>
+
+          <div class="consentimiento-wrap">
+            <div class="consentimiento">
+              <input id="acepto" name="acepto" type="checkbox">
+              <label for="acepto">Autorizo que el equipo de Carlos Montemayor me contacte por teléfono, WhatsApp o correo electrónico para atender mi solicitud de información y asesoría educativa, conforme al <a href="#">aviso de privacidad</a>.</label>
+            </div>
+            <span class="error" style="padding-left:34px">Necesitamos tu autorización para contactarte.</span>
+          </div>
+
+          <button class="btn btn--dorado btn--ancho" type="submit" style="min-height:62px">CONTINUAR PARA ELEGIR FECHA Y HORA</button>
+          <p class="aviso-envio" role="alert"></p>
+          <p style="text-align:center;font-size:14px;color:var(--gris)">Completar este formulario no implica contratar un producto financiero.</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- PREGUNTAS FRECUENTES -->
+    <section class="seccion">
+      <div class="contenedor fila" style="gap:40px 80px">
+        <h2 class="titulo-l" style="flex:1 1 320px">Preguntas frecuentes</h2>
+        <div class="faq" style="flex:2 1 560px;min-width:0">
+          <details open><summary>¿Cuánto necesito para comenzar?</summary><p>Existen alternativas de ahorro educativo con aportaciones desde $3,000 MXN mensuales. La cantidad necesaria dependerá de la edad de tus hijos, tu objetivo, el plazo y las condiciones del producto.</p></details>
+          <details><summary>¿Qué pasa si mi hijo todavía es pequeño?</summary><p>Tener más años antes de la universidad puede permitirte distribuir las aportaciones durante un plazo mayor. La meta y el monto adecuado deben revisarse de forma personalizada.</p></details>
+          <details><summary>¿Y si mi hijo ya tiene 12 o 15 años?</summary><p>Todavía puedes evaluar alternativas. Sin embargo, disponer de menos tiempo podría requerir aportaciones mayores o ajustar la meta educativa.</p></details>
+          <details><summary>¿Puedo prepararme para universidades como el Tec de Monterrey, ITAM, Ibero o Panamericana?</summary><p>Sí, puedes considerar los costos de esas instituciones como referencias para establecer una meta educativa. Las colegiaturas varían por campus, carrera y periodo. No se implica ninguna relación comercial con ellas.</p></details>
+          <details><summary>¿Esto es ahorro, inversión o seguro?</summary><p>Existen soluciones de ahorro educativo que pueden incorporar componentes de inversión y protección mediante un seguro. Carlos te explicará qué tipo de producto se está ofreciendo, sus características, costos, riesgos, beneficios y condiciones antes de que tomes una decisión.</p></details>
+          <details><summary>¿Me garantizan pagar toda la universidad?</summary><p>No. El resultado depende de las aportaciones, el plazo, los costos educativos futuros y las condiciones del producto. Una aportación inicial desde $3,000 no garantiza cubrir toda una carrera.</p></details>
+          <details><summary>¿Tengo que contratar durante la asesoría?</summary><p>No. La finalidad de la asesoría es conocer tus objetivos, resolver dudas y evaluar alternativas antes de tomar una decisión.</p></details>
+          <details data-solo-si-gratuita hidden><summary>¿La asesoría es gratuita?</summary><p>Sí, la asesoría inicial es gratuita y sin obligación de contratar.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- BANDA DE GRADUACIÓN -->
+    <section class="banda" aria-label="Graduación">
+      <img src="img/graduacion.jpg" alt="Jóvenes recién graduados lanzan sus birretes al aire" loading="lazy">
+      <p>Ese día llega más rápido de lo que imaginas.</p>
+    </section>
+
+    <!-- CIERRE -->
+    <section class="seccion seccion--dorada" style="padding-top:112px;padding-bottom:112px">
+      <div class="contenedor fila" style="align-items:flex-end;justify-content:space-between;gap:32px 64px">
+        <div class="pila" style="flex:1 1 640px;min-width:0;gap:18px">
+          <p style="font-family:var(--serif);font-weight:800;font-size:clamp(34px,4.8vw,62px);line-height:1.06;letter-spacing:-0.5px">La mejor herencia no es una casa. Es una carrera que nadie les puede quitar.</p>
+          <p style="max-width:60ch;font-size:18px;color:#2b2925">Hoy puedes comenzar a preparar las oportunidades educativas que deseas para tus hijos. Conoce alternativas de ahorro e inversión para su universidad y descubre qué posibilidades podrían adaptarse a tu familia.</p>
+        </div>
+        <a class="btn btn--negro" href="#registro">AGENDA TU ASESORÍA CON CARLOS</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pila" style="gap:18px">
+      <div class="fila" style="align-items:center;justify-content:space-between;gap:16px">
+        <div>
+          <span class="marca" style="font-size:20px;letter-spacing:2px">CARLOS MONTEMAYOR</span>
+          <span style="display:block;font-size:14px;color:var(--gris)">Planeación patrimonial y educativa</span>
+        </div>
+        <nav>
+          <a href="#">Aviso de privacidad</a>
+          <a href="#">Términos y condiciones</a>
+          <a href="#">[Datos de contacto]</a>
+        </nav>
+      </div>
+      <p class="nota">Los ejemplos y proyecciones presentados son ilustrativos y no constituyen una garantía de rendimientos, resultados o costos universitarios futuros. Las características, riesgos, beneficios, costos y condiciones dependen del producto financiero específico.</p>
+    </div>
+  </footer>
+
+  <div class="barra-movil">
+    <span>Asesoría personalizada<br>con Carlos Montemayor</span>
+    <a class="btn btn--dorado" href="#registro">Agendar</a>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
